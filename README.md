@@ -81,3 +81,5 @@ Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](http
 |---|---|---|
 | 1.0 | December 2026 | First public release: Project file and Program Roll-up |
 | 1.1 | December 2026 | Renamed to Project Controls & Status Report (formerly Program & Project Status Report). Added Starter Kit and Demo zips and a Getting Started guide. File names no longer include the version, so download links stay the same. Existing 1.0 files keep working with the 1.1 Roll-up. |
+| 1.2 | December 2026 | Change Log budget check explains itself: flags funding approvals not yet Approved, change requests missing a category, and pending change requests not yet in the approved budget. |
+| 1.3 | December 2026 | Redesigned Status Report for PDF (two Letter pages: title band, key facts, rating tiles, financial KPIs; empty rows hidden). New Decisions needed field. Project tab moved next to Settings. Every Settings and Project field now says whether it is required and what it is for. More colour choices (Excel's theme colours cannot be changed on protected tabs). Unused settings removed. |
