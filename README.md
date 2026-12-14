@@ -1,26 +1,34 @@
-# Program & Project Status Report (Excel)
+# Project Controls & Status Report (Excel)
 
-Free Excel tools for monthly project and program status reporting, from **[Stronghold Consulting Group](https://strongholdconsulting.group/)**.
+A free, corporate-grade project controls system and status report in Excel, from **[Stronghold Consulting Group](https://strongholdconsulting.group/)**. It tracks budget, forecast, actuals, commitments, accruals, change control and estimate at completion, and produces a one-page monthly status report. A Program Roll-up combines every project into program reports.
 
-- **Project file**: one per project, kept by its Project Manager. It covers status ratings, budget, forecast, actuals, commitments, accruals, change log, RAID, milestones and forecast accuracy, and produces a one-page status report.
+- **Project file**: one per project, kept by its Project Manager.
 - **Program Roll-up**: one per program. It reads every Project file in a shared folder with Power Query and produces program-level reports.
 
-The tools contain no macros and work for any industry. They are licensed under CC BY 4.0, so they are free to use and adapt with credit.
+No macros, nothing to install, any industry. Licensed under CC BY 4.0: free to use and adapt with credit.
+
+> **Before you start**
+> - **Excel:** Microsoft 365, or Excel 2021 or later, on Windows or Mac.
+> - **One project:** the Project file works anywhere, even on your own computer. OneDrive, SharePoint or Teams is recommended so others can read it.
+> - **A program:** the Roll-up and every Project file must be in **one** OneDrive, SharePoint or Teams folder, and the refresh needs **desktop** Excel.
+> - **Unzip** before opening. Full steps are in **GETTING_STARTED.pdf** (also inside both zips).
 
 ---
 
-## What's in this repository
+## Downloads
+
+Get them from the **[latest release](../../releases/latest)**.
 
 | File | What it is |
 |---|---|
-| `Project_Status_Report_v1.0_BLANK.xlsx` | Empty Project file: start here for a real project |
-| `Project_Status_Report_v1.0_EXAMPLE.xlsx` | The same file filled with a fictional construction project, to explore |
-| `Program_Rollup_v1.0_BLANK.xlsx` | Empty Program Roll-up |
-| `Program_Rollup_v1.0_EXAMPLE.xlsx` | Roll-up showing sample data for the three example projects |
-| `Northgate_test_program.zip` | A complete test program: three Project files and a Roll-up, to try the refresh on your own OneDrive or SharePoint |
-| `RollupQueries.txt` | The Power Query code used by the Roll-up, also on its *Query Code* tab, for review or easy copying |
-
-Download the files from the **[latest release](../../releases/latest)**.
+| `Project_Controls_Starter_Kit.zip` | **Start here.** Both blank files, the Getting Started guide and the Roll-up query code |
+| `Project_Controls_Demo_Program.zip` | A complete fictional program (three Project files and a Roll-up) to try the refresh on your own OneDrive or SharePoint |
+| `GETTING_STARTED.pdf` | Two-page setup guide: one project, a program roll-up, the demo, and troubleshooting |
+| `Project_Controls_Status_Report_BLANK.xlsx` | Empty Project file |
+| `Project_Controls_Status_Report_EXAMPLE.xlsx` | The same file filled with a fictional construction project, to explore |
+| `Program_Rollup_BLANK.xlsx` | Empty Program Roll-up |
+| `Program_Rollup_EXAMPLE.xlsx` | Roll-up showing the three example projects |
+| `RollupQueries.txt` | The Roll-up's Power Query code (also on its *Query Code* tab) |
 
 ---
 
@@ -45,24 +53,19 @@ Download the files from the **[latest release](../../releases/latest)**.
 
 ---
 
-## Requirements
-
-- **Excel**: Microsoft 365, or Excel 2021 or later, on Windows or Mac. Excel for the web can view and type, but the Roll-up refresh needs desktop Excel.
-- **Shared folder (Roll-up only)**: all Project files and the Roll-up in one SharePoint, Teams or OneDrive folder.
-
 ## Quick start: one project
 
-1. Download `Project_Status_Report_v1.0_BLANK.xlsx`, rename it `ProgramID_ProjectID_ShortName.xlsx`, and save it in your shared folder.
+1. Download the Starter Kit, unzip it, and take `Project_Controls_Status_Report_BLANK.xlsx`; rename it `ProgramID_ProjectID_ShortName.xlsx`, and save it in your shared folder.
 2. Open it and follow the **How To** tab, guide A (first-time setup).
 3. Each month, follow guides B (actuals) and C (forecast), then read the Status Report tab.
 
 ## Quick start: a program
 
-1. Put every Project file and `Program_Rollup_v1.0_BLANK.xlsx` in one folder.
+1. Put every Project file and `Program_Rollup_BLANK.xlsx` in one folder.
 2. Open the Roll-up in desktop Excel and follow its **How To** tab, guide A (about 30 minutes, once).
 3. Each month, change the reporting month and choose **Data > Refresh All**.
 
-**Want to see it working first?** Unzip `Northgate_test_program.zip` into a OneDrive or SharePoint folder. In the Roll-up, paste that folder's path into Settings, then follow How To steps A4 to A8.
+**Want to see it working first?** Unzip `Project_Controls_Demo_Program.zip`, upload the folder to OneDrive or SharePoint, and follow part C of GETTING_STARTED.pdf.
 
 ---
 
@@ -77,3 +80,4 @@ Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](http
 | Version | Date | Notes |
 |---|---|---|
 | 1.0 | December 2026 | First public release: Project file and Program Roll-up |
+| 1.1 | December 2026 | Renamed to Project Controls & Status Report (formerly Program & Project Status Report). Added Starter Kit and Demo zips and a Getting Started guide. File names no longer include the version, so download links stay the same. Existing 1.0 files keep working with the 1.1 Roll-up. |
