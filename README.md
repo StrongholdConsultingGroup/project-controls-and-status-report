@@ -17,18 +17,18 @@ No macros, nothing to install, any industry. Licensed under CC BY 4.0: free to u
 
 ## Downloads
 
-Get them from the **[latest release](../../releases/latest)**.
+Click a file name to download it. These links always give the newest version.
 
 | File | What it is |
 |---|---|
-| `Project_Controls_Starter_Kit.zip` | **Start here.** Both blank files, the Getting Started guide and the Roll-up query code |
-| `Project_Controls_Demo_Program.zip` | A complete fictional program (three Project files and a Roll-up) to try the refresh on your own OneDrive or SharePoint |
-| `GETTING_STARTED.pdf` | Two-page setup guide: one project, a program roll-up, the demo, and troubleshooting |
-| `Project_Controls_Status_Report_BLANK.xlsx` | Empty Project file |
-| `Project_Controls_Status_Report_EXAMPLE.xlsx` | The same file filled with a fictional construction project, to explore |
-| `Program_Rollup_BLANK.xlsx` | Empty Program Roll-up |
-| `Program_Rollup_EXAMPLE.xlsx` | Roll-up showing the three example projects |
-| `RollupQueries.txt` | The Roll-up's Power Query code (also on its *Query Code* tab) |
+| [`Project_Controls_Starter_Kit.zip`](https://github.com/StrongholdConsultingGroup/project-controls-and-status-report/raw/main/Project_Controls_Starter_Kit.zip) | **Start here.** Both blank files, the Getting Started guide and the Roll-up query code |
+| [`Project_Controls_Demo_Program.zip`](https://github.com/StrongholdConsultingGroup/project-controls-and-status-report/raw/main/Project_Controls_Demo_Program.zip) | A complete fictional program (three Project files and a Roll-up) to try the refresh on your own OneDrive or SharePoint |
+| [`GETTING_STARTED.pdf`](https://github.com/StrongholdConsultingGroup/project-controls-and-status-report/raw/main/GETTING_STARTED.pdf) | Two-page setup guide: one project, a program roll-up, the demo, and troubleshooting |
+| [`Project_Controls_Status_Report_BLANK.xlsx`](https://github.com/StrongholdConsultingGroup/project-controls-and-status-report/raw/main/Project_Controls_Status_Report_BLANK.xlsx) | Empty Project file |
+| [`Project_Controls_Status_Report_EXAMPLE.xlsx`](https://github.com/StrongholdConsultingGroup/project-controls-and-status-report/raw/main/Project_Controls_Status_Report_EXAMPLE.xlsx) | The same file filled with a fictional construction project, to explore |
+| [`Program_Rollup_BLANK.xlsx`](https://github.com/StrongholdConsultingGroup/project-controls-and-status-report/raw/main/Program_Rollup_BLANK.xlsx) | Empty Program Roll-up |
+| [`Program_Rollup_EXAMPLE.xlsx`](https://github.com/StrongholdConsultingGroup/project-controls-and-status-report/raw/main/Program_Rollup_EXAMPLE.xlsx) | Roll-up showing the three example projects |
+| [`RollupQueries.txt`](https://github.com/StrongholdConsultingGroup/project-controls-and-status-report/raw/main/RollupQueries.txt) | The Roll-up's Power Query code (also on its *Query Code* tab) |
 
 ---
 
