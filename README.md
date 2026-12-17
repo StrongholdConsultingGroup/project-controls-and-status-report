@@ -39,6 +39,7 @@ Click a file name to download it. These links always give the newest version.
   - **Committed costs**: purchase orders and contracts, in any currency.
   - **Accruals**: suggested from work delivered but not invoiced, above a minimum you set.
   - **EAC** (estimate at completion): actuals plus whichever is larger of the open commitments or the remaining forecast.
+- **Cost Workings**: a scratch tab with the same months as Budget and Forecast, in two sections (Budget and Forecast). Add working rows (each person, contract or item with its Cost ID, % time, rate, hours), and link rows add them up by Cost ID and check them against the Budget and Forecast tabs, so the file records how each line was built.
 - **Change log**: funding approvals, change requests, in-budget transfers and baselines, with a check that the budget matches what was approved.
 - **Forecast accuracy**: how close each month's forecast was to what was actually spent, one month and three months ahead.
 - **Settings**: role names, cost categories, thresholds, colours, and whether actuals are typed or imported from your ERP.
@@ -83,3 +84,4 @@ Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](http
 | 1.1 | December 2026 | Renamed to Project Controls & Status Report (formerly Program & Project Status Report). Added Starter Kit and Demo zips and a Getting Started guide. File names no longer include the version, so download links stay the same. Existing 1.0 files keep working with the 1.1 Roll-up. |
 | 1.2 | December 2026 | Change Log budget check explains itself: flags funding approvals not yet Approved, change requests missing a category, and pending change requests not yet in the approved budget. |
 | 1.3 | December 2026 | Redesigned Status Report for PDF (two Letter pages: title band, key facts, rating tiles, financial KPIs; empty rows hidden). New Decisions needed field. Project tab moved next to Settings. Every Settings and Project field now says whether it is required and what it is for. More colour choices (Excel's theme colours cannot be changed on protected tabs). Unused settings removed. |
+| 1.4 | December 2026 | New Cost Workings tab (team build-ups and other working behind Budget and Forecast lines, linked with Paste Link). Entry cells are now pale green instead of yellow. Wider Status Report columns so milestone dates always fit. Program Roll-up recoloured to match; it works with 1.3 and 1.4 project files. |
