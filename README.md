@@ -1,5 +1,7 @@
 # Project Controls & Status Report (Excel)
 
+**Current version:** 1.5 (2026-12-17). Each file shows its version, release date and what changed on the ReadMe tab (VERSION section).
+
 A free, corporate-grade project controls system and status report in Excel, from **[Stronghold Consulting Group](https://strongholdconsulting.group/)**. It tracks budget, forecast, actuals, commitments, accruals, change control and estimate at completion, and produces a one-page monthly status report. A Program Roll-up combines every project into program reports.
 
 - **Project file**: one per project, kept by its Project Manager.
@@ -85,3 +87,5 @@ Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](http
 | 1.2 | December 2026 | Change Log budget check explains itself: flags funding approvals not yet Approved, change requests missing a category, and pending change requests not yet in the approved budget. |
 | 1.3 | December 2026 | Redesigned Status Report for PDF (two Letter pages: title band, key facts, rating tiles, financial KPIs; empty rows hidden). New Decisions needed field. Project tab moved next to Settings. Every Settings and Project field now says whether it is required and what it is for. More colour choices (Excel's theme colours cannot be changed on protected tabs). Unused settings removed. |
 | 1.4 | December 2026 | New Cost Workings tab (team build-ups and other working behind Budget and Forecast lines, linked with Paste Link). Entry cells are now pale green instead of yellow. Wider Status Report columns so milestone dates always fit. Program Roll-up recoloured to match; it works with 1.3 and 1.4 project files. |
+
+| 1.5 | 2026-12-17 | New VERSION section on the ReadMe of the project file and the Program Roll-up. (1.4 added the Cost Workings tab and wider Status Report columns.) |
